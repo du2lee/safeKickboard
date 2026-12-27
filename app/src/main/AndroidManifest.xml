@@ -25,7 +25,7 @@
         android:theme="@style/Theme.KickBoard">
         <meta-data
             android:name="com.google.android.geo.API_KEY"
-            android:value="AIzaSyA-f5k2ARRnqQBjErD7o1syZ1vfbhTSx7I" />
+            android:value="${MAPS_API_KEY}" />
         <activity
             android:name=".view.BillActivity"
             android:exported="false" />
